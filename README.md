@@ -41,3 +41,68 @@ Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/sett
 
 ### Resources
 - [Mintlify documentation](https://mintlify.com/docs)
+
+---
+
+# AUBG Homepage Clone
+
+This repository also contains a **Next.js clone of the AUBG homepage** in the `/aubg` directory.
+
+## Quick Start for AUBG Project
+
+```bash
+# Navigate to the project
+cd aubg
+
+# Install dependencies (first time only)
+npm install
+
+# Run development server
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) to view the AUBG homepage.
+
+## AUBG Project Details
+
+- **Framework**: Next.js 15 with TypeScript
+- **Styling**: Tailwind CSS
+- **Features**: Fully responsive, accessible, production-ready
+- **Documentation**: See `/aubg/README.md` and `/AUBG_PROJECT.md`
+
+### Key Commands
+
+```bash
+# Development
+cd aubg && npm run dev          # Start dev server
+
+# Production
+cd aubg && npm run build        # Build for production
+cd aubg && npm start            # Start production server
+
+# Type checking
+cd aubg && npm run lint         # Run ESLint
+```
+
+### Project Structure
+
+```
+aubg/
+├── app/                # Next.js App Router
+│   ├── layout.tsx     # Root layout
+│   ├── page.tsx       # Homepage
+│   └── globals.css    # Global styles
+├── components/        # React components
+│   ├── Header.tsx
+│   ├── Hero.tsx
+│   ├── ImageCTA.tsx
+│   ├── Academics.tsx
+│   ├── AUBGToday.tsx
+│   └── Footer.tsx
+└── public/           # Static assets
+```
+
+For complete documentation, see:
+- `/aubg/README.md` - Project README
+- `/AUBG_PROJECT.md` - Detailed documentation
+- `/aubg/PROJECT_SUMMARY.md` - Implementation summary
